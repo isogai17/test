@@ -1,2 +1,74 @@
-<h1>afternoon</h1>
-h1テスト
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <title>PHOTO BOOK</title>
+    <meta name="description" content="テキストテキストテキストテキストテキストテキストテキストテキスト">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+    <div class="l-container">
+      <header class="header" id="header">
+        <h1 class="header__title">
+          <a class="header__logo-link" href="index.html">
+            <img class="header__logo" src="img/logo.svg" alt="PHOTO BOOK">
+          </a>
+        </h1>
+      </header>
+
+      <main>
+        <div class="mainvisual" id="mainvisual">
+          <img class="mainvisual__img" src="img/mainvisual.jpg" alt="テキストテキストテキスト">
+        </div>
+
+        <section class="index" id="index">
+          <div class="l-inner">
+            <!-- section-title は共通コンポーネント、index__title で配置を制御（Mix） -->
+            <h2 class="section-title index__title">INDEX</h2>
+            <ol class="index__list">
+              <li class="index__item">タイトルタイトルタイトルタイトルタイトルタイトルタイトルタイトル</li>
+              <li class="index__item">タイトルタイトルタイトルタイトルタイトルタイトルタイトルタイトル</li>
+              <li class="index__item">タイトルタイトルタイトルタイトルタイトルタイトルタイトルタイトル</li>
+              <li class="index__item">タイトルタイトルタイトルタイトルタイトルタイトルタイトルタイトル</li>
+              <li class="index__item">タイトルタイトルタイトルタイトルタイトルタイトルタイトルタイトル</li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="detail" id="detail">
+          <div class="l-inner">
+            <h2 class="section-title detail__title">DETAIL</h2>
+            <div class="detail__content">
+              <img class="detail__img" src="img/detail.jpg" alt="">
+              <div class="detail__body">
+                <p class="detail__name">タイトルタイトルタイトル</p>
+                <dl class="detail__meta">
+                  <dt class="detail__meta-term">著者</dt>
+                  <dd class="detail__meta-desc">タイトルタイトルタイトル</dd>
+                  <dt class="detail__meta-term">出版社</dt>
+                  <dd class="detail__meta-desc">タイトルタイトルタイトル</dd>
+                  <dt class="detail__meta-term">発行年</dt>
+                  <dd class="detail__meta-desc">タイトルタイトルタイトル</dd>
+                </dl>
+                <p class="detail__text">
+                  テキストテキストテキストテキストテキストテキスト
+                  テキストテキストテキストテキストテキストテキスト
+                </p>
+                <a class="detail__link" href="#" target="_blank" rel="noopener noreferrer">オンラインストアで見る</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer" id="footer">
+        <!-- l-inner（横幅制御）と footer__copyright（見た目）の Mix -->
+        <p class="footer__copyright l-inner">&copy; 2020 PHOTO BOOK</p>
+      </footer>
+    </div>
+  </body>
+</html>
