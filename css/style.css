@@ -1,0 +1,215 @@
+@charset "UTF-8";
+
+/* =============================================================
+   CSS設計メモ
+   Foundation … 変数・リセット・ベースのタイプ設定
+   Layout     … ページ全体の枠（l- プレフィックス）
+   Component  … 再利用するパーツ（BEM: block__element--modifier）
+   ============================================================= */
+
+/* =============================================================
+   Foundation
+   ============================================================= */
+:root {
+  --color-text: #2d2d2d;
+  --color-bg: #ffffff;
+  --font-base: "Crimson Text", serif;
+  --container-width: 1000px;
+  --gutter: 18px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  font-family: var(--font-base);
+  line-height: 1.8;
+}
+
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+/* =============================================================
+   Layout
+   ============================================================= */
+.l-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+/* =============================================================
+   Component: Main Visual
+   ============================================================= */
+.mainvisual {
+  width: 90vw;
+  margin: 4% auto 0;
+}
+
+.mainvisual__image {
+  width: 100%;
+}
+
+/* =============================================================
+   Component: Header
+   ============================================================= */
+.header {
+  display: flex;
+  align-items: center;
+  width: 90vw;
+  margin: 0 auto 30px;
+  padding: 32px 0;
+}
+
+.header__logo {
+  width: 110px;
+  margin: 0 50px 0 0;
+  line-height: 1;
+}
+
+.header__logo-link {
+  display: block;
+}
+
+.header__menu {
+  display: flex;
+}
+
+.header__item {
+  margin-right: 30px;
+  font-size: 0.875rem;
+}
+
+.header__item:last-child {
+  margin-right: 0;
+}
+
+.header__link {
+  transition: opacity 0.3s;
+}
+
+.header__link:hover {
+  opacity: 0.6;
+}
+
+/* =============================================================
+   Component: Section（Concept / Work 共通パーツ）
+   ============================================================= */
+.section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.section__media {
+  width: 50%;
+}
+
+.section__body {
+  width: 50%;
+  padding: 0 7%;
+}
+
+.section__title {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+  font-weight: normal;
+}
+
+.section__subtitle {
+  display: inline-block;
+  margin-bottom: 25px;
+}
+
+.section__text {
+  margin: 0 0 1em;
+}
+
+.section__text:last-child {
+  margin-bottom: 0;
+}
+
+/* =============================================================
+   Component: Footer
+   ============================================================= */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  font-size: 0.875rem;
+}
+
+.footer__logo {
+  width: 110px;
+}
+
+.footer__copyright {
+  margin: 0;
+}
+
+/* =============================================================
+   Responsive（〜767px）
+   ============================================================= */
+@media screen and (max-width: 767px) {
+  .mainvisual {
+    width: 100%;
+    margin: 0;
+  }
+
+  .mainvisual__image {
+    height: 50vh;
+    object-fit: cover;
+  }
+
+  .header {
+    width: 100%;
+    padding: 20px 18px;
+  }
+
+  .section {
+    flex-direction: column;
+  }
+
+  /* Work セクションは画像を上に出すため反転 */
+  .section--reverse {
+    flex-direction: column-reverse;
+  }
+
+  .section__media {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .section__body {
+    width: 100%;
+    padding: 0;
+  }
+
+  .section__title {
+    font-size: 1.25rem;
+  }
+}

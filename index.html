@@ -1,72 +1,101 @@
 <!DOCTYPE html>
 <html lang="ja">
   <head>
-    <meta charset="utf-8">
-    <title>PHOTO BOOK</title>
-    <meta name="description" content="テキストテキストテキストテキストテキストテキストテキストテキスト">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" href="img/favicon.ico">
-    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
-    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8" />
+    <title>Wooden Jewelry</title>
+    <meta
+      name="description"
+      content="天然木のぬくもりを身にまとう。ひとつひとつ手作りのジュエリーブランド Wooden Jewelry のブランドサイトです。"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="img/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body>
+    <!-- ============ Main Visual ============ -->
+    <div class="mainvisual">
+      <img class="mainvisual__image" src="img/mainvisual.jpg" alt="" />
+    </div>
+
+    <!-- ============ Header ============ -->
+    <header class="header">
+      <h1 class="header__logo">
+        <a class="header__logo-link" href="index.html">
+          <img src="img/logo.svg" alt="Wooden Jewelry" />
+        </a>
+      </h1>
+
+      <nav class="header__nav">
+        <ul class="header__menu">
+          <li class="header__item">
+            <a class="header__link" href="#concept">Concept</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="#work">Work</a>
+          </li>
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="mailto:xxxxx@xxx.xxx?subject=お問い合わせ"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ============ Main Contents ============ -->
     <div class="l-container">
-      <header class="header" id="header">
-        <h1 class="header__title">
-          <a class="header__logo-link" href="index.html">
-            <img class="header__logo" src="img/logo.svg" alt="PHOTO BOOK">
-          </a>
-        </h1>
-      </header>
-
       <main>
-        <div class="mainvisual" id="mainvisual">
-          <img class="mainvisual__img" src="img/mainvisual.jpg" alt="テキストテキストテキスト">
-        </div>
-
-        <section class="index" id="index">
-          <div class="l-inner">
-            <!-- section-title は共通コンポーネント、index__title で配置を制御（Mix） -->
-            <h2 class="section-title index__title">INDEX</h2>
-            <ol class="index__list">
-              <li class="index__item">タイトルタイトルタイトルタイトルタイトルタイトルタイトルタイトル</li>
-              <li class="index__item">タイトルタイトルタイトルタイトルタイトルタイトルタイトルタイトル</li>
-              <li class="index__item">タイトルタイトルタイトルタイトルタイトルタイトルタイトルタイトル</li>
-              <li class="index__item">タイトルタイトルタイトルタイトルタイトルタイトルタイトルタイトル</li>
-              <li class="index__item">タイトルタイトルタイトルタイトルタイトルタイトルタイトルタイトル</li>
-            </ol>
+        <!-- Concept -->
+        <section id="concept" class="section">
+          <div class="section__media">
+            <img src="img/concept.jpg" alt="" />
+          </div>
+          <div class="section__body">
+            <h2 class="section__title">私たちの考えるジュエリーとは</h2>
+            <span class="section__subtitle">Concept</span>
+            <p class="section__text">
+              森が育てた一片の木を、丁寧に削り、磨き上げる。Wooden
+              Jewelry は、自然の表情をそのまま身につけられる小さなアートを目指しています。
+            </p>
+            <p class="section__text">
+              同じ木目は二つとありません。あなたの肌に馴染み、時とともに深まる色合いを、長く愛していただけたら嬉しいです。
+            </p>
           </div>
         </section>
 
-        <section class="detail" id="detail">
-          <div class="l-inner">
-            <h2 class="section-title detail__title">DETAIL</h2>
-            <div class="detail__content">
-              <img class="detail__img" src="img/detail.jpg" alt="">
-              <div class="detail__body">
-                <p class="detail__name">タイトルタイトルタイトル</p>
-                <dl class="detail__meta">
-                  <dt class="detail__meta-term">著者</dt>
-                  <dd class="detail__meta-desc">タイトルタイトルタイトル</dd>
-                  <dt class="detail__meta-term">出版社</dt>
-                  <dd class="detail__meta-desc">タイトルタイトルタイトル</dd>
-                  <dt class="detail__meta-term">発行年</dt>
-                  <dd class="detail__meta-desc">タイトルタイトルタイトル</dd>
-                </dl>
-                <p class="detail__text">
-                  テキストテキストテキストテキストテキストテキスト
-                  テキストテキストテキストテキストテキストテキスト
-                </p>
-                <a class="detail__link" href="#" target="_blank" rel="noopener noreferrer">オンラインストアで見る</a>
-              </div>
-            </div>
+        <!-- Work -->
+        <section id="work" class="section section--reverse">
+          <div class="section__body">
+            <h2 class="section__title">ハンドメイドにこだわる理由</h2>
+            <span class="section__subtitle">Work</span>
+            <p class="section__text">
+              ひとつの作品が仕上がるまで、すべての工程を職人の手で行っています。機械では拾えない木の声に耳を澄ませながら、最適なかたちを探します。
+            </p>
+            <p class="section__text">
+              手間のかかる仕事だからこそ宿る温度があります。手に取った瞬間の心地よさを、ぜひ確かめてみてください。
+            </p>
+          </div>
+          <div class="section__media">
+            <img src="img/work.jpg" alt="" />
           </div>
         </section>
       </main>
 
-      <footer class="footer" id="footer">
-        <!-- l-inner（横幅制御）と footer__copyright（見た目）の Mix -->
-        <p class="footer__copyright l-inner">&copy; 2020 PHOTO BOOK</p>
+      <!-- ============ Footer ============ -->
+      <footer class="footer">
+        <div class="footer__logo">
+          <img src="img/logo.svg" alt="Wooden Jewelry" />
+        </div>
+        <p class="footer__copyright">&copy; 2021 Wooden Jewelry</p>
       </footer>
     </div>
   </body>
