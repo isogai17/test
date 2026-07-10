@@ -1,0 +1,423 @@
+@charset "UTF-8";
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+html {
+  font-size: 100%;
+}
+body {
+  background-color: #f0f0f0;
+  color: #000;
+  font-size: 0.875rem;
+}
+a {
+  color: #000;
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+li {
+  list-style: none;
+}
+
+/* ==========================================================================
+   Layout
+   ========================================================================== */
+.l-container {
+  width: 100%;
+  max-width: 1032px;
+  padding: 0 16px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   Component: 見出し(英語/日本語の2段見出し)
+   ========================================================================== */
+.c-heading {
+  font-weight: normal;
+  line-height: 1;
+  margin-bottom: 50px;
+}
+.c-heading::after {
+  content: "";
+  width: 40px;
+  height: 1px;
+  background-color: #000;
+  display: block;
+}
+.c-heading__en {
+  display: block;
+  font-size: 2.25rem;
+  letter-spacing: 0.3em;
+  margin-bottom: 10px;
+}
+.c-heading__ja {
+  display: block;
+  font-size: 0.875rem;
+  margin-bottom: 36px;
+}
+
+/* ==========================================================================
+   Block: header
+   ========================================================================== */
+.header {
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__inner {
+  display: flex;
+  align-items: center;
+}
+.header__logo {
+  width: 100px;
+  line-height: 1px;
+  margin-right: 60px;
+}
+.header__logo-link {
+  display: block;
+}
+.header__nav-list {
+  display: flex;
+  align-items: center;
+}
+.header__nav-item {
+  margin-right: 30px;
+}
+.header__nav-item:last-child {
+  margin-right: 0;
+}
+.header__contact {
+  width: 200px;
+  height: 80px;
+  line-height: 80px;
+  background-color: #000;
+  color: #fff;
+  font-size: 0.75rem;
+  display: inline-block;
+  text-align: center;
+}
+.header__contact:hover {
+  background-color: #333;
+}
+
+/* ==========================================================================
+   Block: mainvisual
+   ========================================================================== */
+.mainvisual {
+  margin-bottom: 120px;
+}
+.mainvisual__image {
+  width: 100%;
+  height: calc(100vh - 80px);
+  object-fit: cover;
+}
+
+/* ==========================================================================
+   Block: news
+   ========================================================================== */
+.news {
+  margin-bottom: 120px;
+}
+.news__list {
+  display: flex;
+  justify-content: space-between;
+}
+.news__item {
+  width: calc(100% / 3);
+  border-right: solid 1px #000;
+  padding: 10px 20px;
+}
+.news__item:first-child {
+  padding-left: 0;
+}
+.news__item:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+.news__date-area {
+  margin-bottom: 16px;
+}
+.news__label {
+  width: 50px;
+  height: 20px;
+  line-height: 20px;
+  background-color: #000;
+  color: #fff;
+  display: inline-block;
+  font-size: 0.75rem;
+  margin-left: 10px;
+  text-align: center;
+}
+
+/* ==========================================================================
+   Block: about
+   ========================================================================== */
+.about {
+  display: flex;
+  margin-bottom: 120px;
+}
+.about__image {
+  width: 55%;
+}
+.about__image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+.about__body {
+  width: 45%;
+  padding: 180px 5% 0 5%;
+}
+.about__text {
+  line-height: 2.2;
+}
+
+/* ==========================================================================
+   Block: business
+   ========================================================================== */
+.business {
+  margin-bottom: 120px;
+}
+.business__columns {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10%;
+}
+.business__column--left {
+  width: 46%;
+  margin-top: 100px;
+}
+.business__column--right {
+  width: 46%;
+}
+.business__item {
+  margin-bottom: 50px;
+}
+.business__item:last-child {
+  margin-bottom: 0;
+}
+.business__item-title {
+  font-weight: bold;
+  margin: 0 0 10px 18px;
+  position: relative;
+}
+.business__item-title::before {
+  content: "";
+  width: 8px;
+  height: 1px;
+  background-color: #000;
+  position: absolute;
+  top: 50%;
+  left: -18px;
+}
+
+/* ==========================================================================
+   Block: company
+   ========================================================================== */
+.company {
+  height: 750px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.company__body {
+  width: 55%;
+  background-color: #fff;
+  padding: 100px 8% 100px 6%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.company__image {
+  width: 53%;
+  position: absolute;
+  top: 115px;
+  right: 0;
+}
+.company__image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+.company__list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.company__list-term {
+  width: 20%;
+  margin-top: 10px;
+}
+.company__list-term:first-of-type {
+  margin-top: 0;
+}
+.company__list-desc {
+  width: 80%;
+  margin-top: 10px;
+}
+.company__list-desc:first-of-type {
+  margin-top: 0;
+}
+.company__list-desc--sub {
+  margin-left: 20%;
+}
+
+/* ==========================================================================
+   Block: footer
+   ========================================================================== */
+.footer {
+  background-color: #fff;
+  padding-bottom: 20px;
+}
+.footer__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 0;
+}
+.footer__logo {
+  width: 100px;
+  line-height: 1px;
+}
+.footer__copyright {
+  font-size: 0.625rem;
+}
+
+/* ==========================================================================
+   SP
+   ========================================================================== */
+@media screen and (max-width: 900px) {
+  .header__logo,
+  .footer__logo {
+    width: 80px;
+    margin: 8px 0;
+  }
+  .c-heading {
+    margin-bottom: 34px;
+  }
+  .c-heading__ja {
+    margin-bottom: 24px;
+  }
+
+  /* header */
+  .header__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .header__contact {
+    display: none;
+  }
+
+  /* mainvisual */
+  .mainvisual {
+    margin-bottom: 80px;
+  }
+
+  /* news */
+  .news {
+    margin-bottom: 80px;
+  }
+  .news__list {
+    flex-direction: column;
+  }
+  .news__item {
+    width: 100%;
+    border-right: none;
+    padding: 10px 0;
+    margin-bottom: 20px;
+  }
+  .news__item:last-child {
+    margin-bottom: 0;
+  }
+
+  /* about */
+  .about {
+    flex-direction: column;
+    margin-bottom: 80px;
+  }
+  .about__image {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+  .about__image img {
+    height: 300px;
+  }
+  .about__body {
+    width: 100%;
+    padding: 0 16px;
+  }
+
+  /* business */
+  .business {
+    margin-bottom: 80px;
+  }
+  .business__columns {
+    flex-direction: column;
+    padding: 0;
+  }
+  .business__column--left {
+    width: 100%;
+    margin: 0 0 30px 0;
+  }
+  .business__column--right {
+    width: 100%;
+  }
+  .business__item {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  .business__item-title {
+    text-align: left;
+  }
+
+  /* company */
+  .company {
+    height: auto;
+    flex-direction: column;
+    position: static;
+  }
+  .company__body {
+    width: 100%;
+    padding: 40px 20px;
+    margin-bottom: 20px;
+    position: static;
+  }
+  .company__image {
+    width: 100%;
+    padding: 0;
+    position: static;
+  }
+  .company__list {
+    flex-direction: column;
+  }
+  .company__list-term {
+    width: 100%;
+    margin-top: 20px;
+  }
+  .company__list-desc {
+    width: 100%;
+    margin-top: 5px;
+    padding-left: 14px;
+  }
+  .company__list-desc:first-of-type {
+    margin-top: 5px;
+  }
+  .company__list-desc--sub {
+    margin-left: 0;
+  }
+
+  /* footer */
+  .footer__top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer__logo {
+    margin-bottom: 10px;
+  }
+}

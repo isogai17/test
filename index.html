@@ -1,2 +1,177 @@
-<h1>afternoon</h1>
-h1テスト
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <title>Web Entertainment Design</title>
+    <meta name="description" content="テキストテキストテキストテキストテキストテキストテキストテキスト">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header__inner l-container">
+        <h1 class="header__logo">
+          <a class="header__logo-link" href="index.html">
+            <img class="header__logo-image" src="img/logo.svg" alt="Web Entertainment Design">
+          </a>
+        </h1>
+        <nav class="header__nav">
+          <ul class="header__nav-list">
+            <li class="header__nav-item"><a class="header__nav-link" href="#news">NEWS</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#about">ABOUT</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#business">BUSINESS</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#company">COMPANY</a></li>
+          </ul>
+        </nav>
+      </div>
+      <a class="header__contact" href="#">お問い合わせ</a>
+    </header>
+
+    <main>
+      <div class="mainvisual">
+        <img class="mainvisual__image" src="img/mainvisual.jpg" alt="">
+      </div>
+
+      <section class="news l-container" id="news">
+        <h2 class="c-heading">
+          <span class="c-heading__en">NEWS</span>
+          <span class="c-heading__ja">ニュース</span>
+        </h2>
+
+        <ul class="news__list">
+          <li class="news__item">
+            <div class="news__date-area">
+              <time class="news__date" datetime="2021-01-01">2021.01.01</time>
+              <span class="news__label">NEWS</span>
+            </div>
+            <p class="news__text">タイトルタイトルタイトルタイトル</p>
+          </li>
+          <li class="news__item">
+            <div class="news__date-area">
+              <time class="news__date" datetime="2021-01-01">2021.01.01</time>
+              <span class="news__label">PRESS</span>
+            </div>
+            <p class="news__text">タイトルタイトルタイトルタイトル</p>
+          </li>
+          <li class="news__item">
+            <div class="news__date-area">
+              <time class="news__date" datetime="2021-01-01">2021.01.01</time>
+              <span class="news__label">NEWS</span>
+            </div>
+            <p class="news__text">タイトルタイトルタイトルタイトル</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about__image">
+          <img src="img/about.jpg" alt="">
+        </div>
+
+        <div class="about__body">
+          <h2 class="c-heading">
+            <span class="c-heading__en">ABOUT</span>
+            <span class="c-heading__ja">私たちについて</span>
+          </h2>
+          <p class="about__text">
+            テキストテキストテキストテキストテキストテキスト
+            テキストテキストテキストテキストテキストテキスト
+          </p>
+          <p class="about__text">
+            テキストテキストテキストテキストテキストテキスト
+            テキストテキストテキストテキストテキストテキスト
+          </p>
+          <p class="about__text">
+            テキストテキストテキストテキストテキストテキスト
+            テキストテキストテキストテキストテキストテキスト
+          </p>
+        </div>
+      </section>
+
+      <section class="business l-container" id="business">
+        <h2 class="c-heading">
+          <span class="c-heading__en">BUSINESS</span>
+          <span class="c-heading__ja">事業内容</span>
+        </h2>
+
+        <div class="business__columns">
+          <div class="business__column business__column--left">
+            <div class="business__item">
+              <p class="business__item-title">Web制作・マーケティング</p>
+              <img class="business__item-image" src="img/business1.jpg" alt="">
+            </div>
+            <div class="business__item">
+              <p class="business__item-title">インターネットメディア事業</p>
+              <img class="business__item-image" src="img/business2.jpg" alt="">
+            </div>
+          </div>
+
+          <div class="business__column business__column--right">
+            <div class="business__item">
+              <p class="business__item-title">プロモーション企画・制作</p>
+              <img class="business__item-image" src="img/business3.jpg" alt="">
+            </div>
+            <div class="business__item">
+              <p class="business__item-title">ソーシャル企画・運営</p>
+              <img class="business__item-image" src="img/business4.jpg" alt="">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="company l-container" id="company">
+        <div class="company__body">
+          <h2 class="c-heading">
+            <span class="c-heading__en">COMPANY</span>
+            <span class="c-heading__ja">会社情報</span>
+          </h2>
+
+          <dl class="company__list">
+            <dt class="company__list-term">会社名</dt>
+            <dd class="company__list-desc">ウェブエンターテイメントデザイン株式会社</dd>
+            <dt class="company__list-term">所在地</dt>
+            <dd class="company__list-desc">東京都渋谷区桜丘町99-9 West Building 3F</dd>
+            <dt class="company__list-term">代表</dt>
+            <dd class="company__list-desc">ＸＸＸＸＸＸ</dd>
+            <dt class="company__list-term">設立</dt>
+            <dd class="company__list-desc">2021年1月1日</dd>
+            <dt class="company__list-term">資本金</dt>
+            <dd class="company__list-desc">3,000,000円</dd>
+            <dt class="company__list-term">事業内容</dt>
+            <dd class="company__list-desc">Web制作・マーケティング</dd>
+            <dd class="company__list-desc company__list-desc--sub">インターネットメディア事業</dd>
+            <dd class="company__list-desc company__list-desc--sub">プロモーション企画・制作</dd>
+            <dd class="company__list-desc company__list-desc--sub">ソーシャル企画・運営</dd>
+          </dl>
+        </div>
+
+        <div class="company__image">
+          <img src="img/company.jpg" alt="">
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner l-container">
+        <div class="footer__top">
+          <div class="footer__logo">
+            <img src="img/logo.svg" alt="Web Entertainment Design">
+          </div>
+          <div class="footer__info">
+            <p class="footer__address">
+              Web Entertainment Design Inc.<br>
+              West Building 3F<br>
+              9-99 Sakuragaokacho Shibuya-ku<br>
+              Tokyo, Japan 150-0031
+            </p>
+            <p class="footer__tel">T/99-9999-9999</p>
+          </div>
+        </div>
+        <p class="footer__copyright">&copy; Web Entertainment Design Inc.</p>
+      </div>
+    </footer>
+  </body>
+</html>
